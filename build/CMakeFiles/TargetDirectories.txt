@@ -1,0 +1,3 @@
+/home/chen/atk_yolo11_object_recognize/build/CMakeFiles/atk_yolo11_object_recognize.dir
+/home/chen/atk_yolo11_object_recognize/build/CMakeFiles/edit_cache.dir
+/home/chen/atk_yolo11_object_recognize/build/CMakeFiles/rebuild_cache.dir
